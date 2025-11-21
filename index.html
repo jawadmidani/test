@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smallcats IT Services | Digital Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="Smallcats Logo" class="logo-img">
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="header" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Empowering Your Digital Presence</h1>
+            <p>Your vision, our expertise. Let’s build something amazing together.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="cta-button primary">Start a Project</a>
+                <a href="#portfolio" class="cta-button secondary">View Our Work</a>
+            </div>
+        </div>
+    </header>
+    
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-container">
+                <div class="service-item">
+                    <i class="fas fa-desktop service-icon"></i>
+                    <h3>Website Development</h3>
+                    <p>Creating responsive, beautiful, and functional websites that represent your brand.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-share-alt service-icon"></i>
+                    <h3>Social Media Management</h3>
+                    <p>Boost your online presence with tailored social media strategies.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-pencil-ruler service-icon"></i>
+                    <h3>Logo & Branding</h3>
+                    <p>Designing logos and branding elements that speak to your audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding bg-light">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Team working">
+                </div>
+                <div class="about-text">
+                    <h2>About Us</h2>
+                    <p>At Smallcats, we are passionate about helping businesses establish a strong digital presence. Our team of experts is dedicated to delivering high-quality IT services that drive results.</p>
+                    <p>We specialise in secure, high-performance websites, including work for major radio stations. Our attention to detail ensures that every element aligns with your vision.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Secure HTTPS</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-user-friends"></i>
+                            <span>Client Focused</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Work</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="portfolio-container">
+                
+                <div class="portfolio-item">
+                    <img src="portfolio1.jpg" alt="Project 1">
+                    <div class="portfolio-overlay">
+                        <h3>Project Title 1</h3>
+                        <p>Web Design</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="portfolio2.jpg" alt="Project 2">
+                    <div class="portfolio-overlay">
+                        <h3>Project Title 2</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <img src="portfolio3.jpg" alt="Project 3">
+                    <div class="portfolio-overlay">
+                        <h3>Project Title 3</h3>
+                        <p>Development</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header text-white">
+                <h2>Contact Us</h2>
+                <p>Ready to start? Fill in the form below.</p>
+            </div>
+            <form action="https://formspree.io/f/xkgwzgey" method="POST" class="contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Smallcats. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
